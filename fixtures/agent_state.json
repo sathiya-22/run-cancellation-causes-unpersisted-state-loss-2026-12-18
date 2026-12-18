@@ -1,0 +1,16 @@
+{
+  "run_id": "run-alpha-9921",
+  "graph_node": "tool_execution_node",
+  "sequence_num": 42,
+  "state_payload": {
+    "agent_thought": "Querying internal database for user billing logs...",
+    "pending_tool_call": {
+      "tool": "sql_query_executor",
+      "args": {
+        "query": "SELECT * FROM billing WHERE status = 'pending' LIMIT 50"
+      }
+    },
+    "scratchpad_delta": "Partial rows fetched: 12/50. Interrupted mid-stream."
+  },
+  "timestamp": "2023-10-25T14:30:00Z"
+}
